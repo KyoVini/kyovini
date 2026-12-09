@@ -70,7 +70,7 @@ I’ve built my career in the digital entertainment industry, working across gam
       <blockquote>
         Enemies strategies, amulets FX and game logic strategies and tutorial events. <br>
         Unity: Mobile | Android | IOS <br>
-        :spiral_calendar: 2021 - 2024 
+        :spiral_calendar: 2021 - 2021 | 2024 - 2024 
       </blockquote>
       <a href="https://www.youtube.com/watch?v=Ee31ZT7tlJE">
         <img alt="Trailer" src="https://assets2.ignimgs.com/2012/12/03/mzlvayfotcu480x480-75jpg-489d5b.jpg" width="130"/> 
