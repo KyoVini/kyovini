@@ -28,6 +28,7 @@ I’ve built my career in the digital entertainment industry, working across gam
           <li>Code Quality: Ensure maintainable, reliable, and well-structured UI implementations, following development best practices.</li>
           <li>Cross-functional Collaboration: Work closely with designers, developers, and other stakeholders to deliver seamless and engaging player experiences.</li>
         </ul>
+        :spiral_calendar: 2025 - 2026 
     </blockquote>
     </td>
   </tr>
@@ -54,6 +55,9 @@ I’ve built my career in the digital entertainment industry, working across gam
       </blockquote>
       <blockquote>
         <strong>Humanoid:</strong> <br> A project idea to create an avatar using AI and text-to-speech. The prototype was done with Unreal Engine and MetaHuman
+      </blockquote>
+      <blockquote>
+        :spiral_calendar: 2024 - 2025 
       </blockquote>
     </td>
   </tr>
