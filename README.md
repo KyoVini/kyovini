@@ -36,7 +36,7 @@ I’ve built my career in the digital entertainment industry, working across gam
       <a href="https://www.globant.com/"> <img alt="Globant" src="https://statics.globant.com/com/public/2025-11/Globant%20%281%29_1.svg" width="130"/> </a>
     </td>
     <td>
-      strong>GLOBANT  </strong>
+      <strong>GLOBANT  </strong>
       <blockquote>
         <strong>NFC tech:</strong> <br> It was an initiative to create a bracelet to control access in the room’s office. The app was done with c#.
       </blockquote>
